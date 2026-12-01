@@ -1,0 +1,26 @@
+# Arduino Build-Artefakte
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.eep
+*.lss
+*.sym
+
+# Zugangsdaten / Secrets
+secrets.h
+config_local.h
+
+# Betriebssysteme
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editoren & IDEs
+.vscode/
+.idea/
+*.swp
+*~
